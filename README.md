@@ -4,8 +4,8 @@
 
 SmileCat is a clear aligner tracker for iPhone and Android developed by First Point (First Point Yazılım Limited Şirketi, Ankara, Turkey). Tap when your aligners come out to eat and again when they go back in; SmileCat measures the real wear time in between and shows how today compares with your goal. Mochi, the cat, reflects how the day is going. Wear data, tray plans and photos stay on the phone.
 
-[![Download on the App Store](https://img.shields.io/badge/App%20Store-iOS-000000?logo=apple&logoColor=white)](https://apps.apple.com/app/id6808622619)
-[![Get it on Google Play](https://img.shields.io/badge/Google%20Play-Android-414141?logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.smilecat.alignertracker)
+[![Download on the App Store](https://img.shields.io/badge/App%20Store-iOS-000000?logo=apple&logoColor=white)](https://apps.apple.com/app/id6808622619?pt=127606142&ct=github-smilecat-readme&mt=8)
+[![Get it on Google Play](https://img.shields.io/badge/Google%20Play-Android-414141?logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.smilecat.alignertracker&referrer=utm_source%3Dgithub%26utm_medium%3Dreadme%26utm_campaign%3Dsmilecat)
 
 > This repository holds the public product documentation for SmileCat.
 
@@ -17,7 +17,7 @@ SmileCat is a clear aligner tracker for iPhone and Android developed by First Po
 | Platforms | iOS, Android |
 | Price | Free to use, with an optional SmileCat Plus subscription or lifetime purchase |
 | Category | Health & Fitness |
-| Website | https://firstpoint.com.tr/apps/smilecat |
+| Website | [https://firstpoint.com.tr/apps/smilecat](https://firstpoint.com.tr/apps/smilecat?utm_source=github&utm_medium=readme&utm_campaign=smilecat) |
 | Privacy policy | https://firstpoint.com.tr/apps/smilecat/privacy |
 | Terms | https://firstpoint.com.tr/apps/smilecat/terms |
 | Accessibility | https://firstpoint.com.tr/apps/smilecat/accessibility |
@@ -49,7 +49,7 @@ Yes. The timer, the tray schedule, reminders, chewies and the calendar are free.
 **Is SmileCat a medical device?**
 No. SmileCat does not replace your orthodontist's instructions. Follow the wear time your clinician prescribed.
 
-More questions are answered at https://firstpoint.com.tr/apps/smilecat.
+More questions are answered at [https://firstpoint.com.tr/apps/smilecat](https://firstpoint.com.tr/apps/smilecat?utm_source=github&utm_medium=readme&utm_campaign=smilecat).
 
 ## Screenshots
 
@@ -67,10 +67,10 @@ More questions are answered at https://firstpoint.com.tr/apps/smilecat.
 
 ## Official links
 
-- Website: https://firstpoint.com.tr/apps/smilecat
-- Company: https://firstpoint.com.tr and https://github.com/First-Point
-- App Store: https://apps.apple.com/app/id6808622619
-- Google Play: https://play.google.com/store/apps/details?id=com.smilecat.alignertracker
+- Website: [https://firstpoint.com.tr/apps/smilecat](https://firstpoint.com.tr/apps/smilecat?utm_source=github&utm_medium=readme&utm_campaign=smilecat)
+- Company: [https://firstpoint.com.tr](https://firstpoint.com.tr?utm_source=github&utm_medium=readme&utm_campaign=smilecat) and https://github.com/First-Point
+- App Store: [https://apps.apple.com/app/id6808622619](https://apps.apple.com/app/id6808622619?pt=127606142&ct=github-smilecat-readme&mt=8)
+- Google Play: [https://play.google.com/store/apps/details?id=com.smilecat.alignertracker](https://play.google.com/store/apps/details?id=com.smilecat.alignertracker&referrer=utm_source%3Dgithub%26utm_medium%3Dreadme%26utm_campaign%3Dsmilecat)
 - Machine-readable facts: [app.json](app.json)
 
 ## License
